@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kencha Shirisha - Portfolio</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      scroll-behavior: smooth;
+      background: #f2f7fc;
+      color: #333;
+      padding-top: 80px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #3498db, #8e44ad);
+    }
+    .navbar-brand {
+      font-family: 'Merriweather', serif;
+      font-size: 1.6rem;
+      color: #fff !important;
+    }
+    .nav-link {
+      color: white !important;
+      font-weight: 500;
+      margin-left: 12px;
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0%;
+      height: 2px;
+      background: white;
+      bottom: -4px;
+      left: 0;
+      transition: width 0.3s;
+    }
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    /* Hero/Profile */
+    #home {
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .profile-name {
+      font-family: 'Merriweather', serif;
+      font-size: 2.5rem;
+      margin-top: 20px;
+    }
+    .bio {
+      max-width: 700px;
+      margin: 20px auto;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .resume-btn {
+      margin-top: 20px;
+    }
+
+    /* Portfolio */
+    #portfolio {
+      padding: 80px 20px;
+      background: #fff;
+      text-align: center;
+    }
+    .project-card {
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      border: none;
+      transition: transform 0.3s;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* Social */
+    .social-links {
+      margin-top: 30px;
+    }
+    .social-links a {
+      font-size: 1.5rem;
+      color: #8e44ad;
+      margin: 0 10px;
+      transition: color 0.3s ease;
+    }
+    .social-links a:hover {
+      color: #3498db;
+    }
+
+    /* Contact */
+    #contact {
+      padding: 80px 20px;
+      background: #f8f9fa;
+      text-align: center;
+    }
+    .contact-form {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    /* Footer */
+    footer {
+      background: #8e44ad;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Kencha Shirisha</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HOME / HERO -->
+  <section id="home">
+    <img src= "C:\Users\HP\OneDrive\Desktop\ae68f939-fdc6-4b72-9a25-30f73e8e570a.jpg"alt="Kencha Shirisha" class="profile-img">
+    <h1 class="profile-name">Kencha Shirisha</h1>
+    <p class="bio">
+      A motivated and professional individual with a passion for innovation, design, and learning.
+      Shirisha blends creativity with technical skill to deliver elegant, modern solutions to real-world challenges.
+    </p>
+    <a href="C:\Users\HP\OneDrive\Desktop\02991c24-7ab0-4c83-a25a-eedc52ebd3ad.jpg" download class="btn btn-primary resume-btn">Download Resume</a>
+
+    <div class="social-links">
+      <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:example@example.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <h2>My Work</h2>
+    <div class="row justify-content-center mt-4">
+      <div class="col-md-4 mb-4">
+        <div class="card project-card">
+          <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Project 1">
+          <div class="card-body">
+            <h5 class="card-title">Project One</h5>
+            <p class="card-text">A brief description of the project. Highlight your role or tools used.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card project-card">
+          <img src="https://via.placeholder.com/400x200" class="card-img-top" alt="Project 2">
+          <div class="card-body">
+            <h5 class="card-title">Project Two</h5>
+            <p class="card-text">Another project description, possibly including outcomes or links.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>You can reach out through this form or via my social links above.</p>
+    <form class="contact-form mt-4">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Kencha Shirisha. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
